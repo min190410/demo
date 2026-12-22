@@ -884,7 +884,7 @@ nav .sub button.off{opacity:.35;cursor:not-allowed}
 .pl-wrap{width:min(504px,100%);margin:0 auto}
 .pl-brand{display:flex;align-items:center;gap:6px;margin-bottom:10px;min-height:40px}
 .emb2{border-radius:50%;display:block;flex:none}
-.pl-hufs{font:700 36px/1 "Nanum Myeongjo",Georgia,serif;color:var(--p-navy);letter-spacing:-.03em;margin-left:2px}
+.pl-hufs{font:700 26px/1 "Nanum Myeongjo",Georgia,serif;color:var(--p-navy);letter-spacing:-.03em;margin-left:2px;white-space:nowrap}
 .pl-sys{display:flex;flex-direction:column;gap:2px;line-height:1.15;margin-left:6px}
 .pl-sys b{font:700 17px/1.1 var(--font);color:var(--p-navy);letter-spacing:-.04em}
 .pl-sys i{font:400 10.5px/1.1 "Nanum Myeongjo",Georgia,serif;font-style:normal;color:var(--p-navy)}
@@ -908,7 +908,7 @@ nav .sub button.off{opacity:.35;cursor:not-allowed}
 .pl-help .q{flex:none;width:76px;align-self:stretch;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#0e8a92;font:700 11px var(--font);border-right:1px solid #cdd9db;padding-right:12px}
 .pl-help ul{margin:0;padding:0;list-style:none;font:400 11px/1.7 var(--font);color:#333;min-width:0}
 .pl-help li::before{content:"•";color:#2a9ca4;margin-right:6px}
-@media (max-width:720px){.pl{padding-top:32px}.pl-box{padding:28px 16px 24px}.pl-hufs{font-size:30px}}
+@media (max-width:720px){.pl{padding-top:32px}.pl-box{padding:28px 16px 24px}.pl-hufs{font-size:19px}}
 
 .portal{display:grid;grid-template-rows:72px minmax(0,1fr);height:100%;background:#fff}
 .ph{display:flex;align-items:center;gap:24px;padding:0 max(18px,env(safe-area-inset-right,0px)) 0 max(18px,env(safe-area-inset-left,0px));background:linear-gradient(#fff,#ececec);border-bottom:2px solid #1b2f4d;min-width:0}
@@ -1147,7 +1147,7 @@ const emb=w=>`<img class="emb2" src="${LOGO}" alt="" width="${w}" height="${w}" 
 function login(){
   let sid='';try{sid=localStorage.getItem('hr-last-id')||''}catch(_){}
   return `<div class="pl"><div class="pl-wrap">
-  <div class="pl-brand">${emb(38)}<b class="pl-hufs">한국외대</b><span class="pl-sys"><b>교원 인사 관리 시스템</b><i>Faculty HR System · 시연용</i></span></div>
+  <div class="pl-brand">${emb(38)}<b class="pl-hufs">한국외국어대학교</b><span class="pl-sys"><b>교원 인사 관리 시스템</b><i>Faculty HR System · 시연용</i></span></div>
   <div class="pl-box"><h1>LOGIN</h1>
   <form id="lf" novalidate>
     <div class="pl-row"><div class="pl-in"><input id="sabun" inputmode="numeric" autocomplete="username" placeholder="ID" aria-label="사번" value="${esc(sid)}"><input id="pw" type="password" autocomplete="current-password" placeholder="PASSWORD" aria-label="비밀번호"></div><button class="go" type="submit">LOGIN</button></div>
