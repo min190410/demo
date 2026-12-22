@@ -1146,7 +1146,7 @@ const emb=w=>`<span class="emb2" style="width:${w}px;height:${w}px;border:2px so
 function login(){
   let sid='';try{sid=localStorage.getItem('hr-last-id')||''}catch(_){}
   return `<div class="pl"><div class="pl-wrap">
-  <div class="pl-brand">${emb(38)}<b class="pl-hufs">00대</b><span class="pl-sys"><b>교원 인사 관리 시스템</b><i>Faculty HR System · 시연용</i></span></div>
+  <div class="pl-brand">${emb(38)}<b class="pl-hufs">한국외대</b><span class="pl-sys"><b>교원 인사 관리 시스템</b><i>Faculty HR System · 시연용</i></span></div>
   <div class="pl-box"><h1>LOGIN</h1>
   <form id="lf" novalidate>
     <div class="pl-row"><div class="pl-in"><input id="sabun" inputmode="numeric" autocomplete="username" placeholder="ID" aria-label="사번" value="${esc(sid)}"><input id="pw" type="password" autocomplete="current-password" placeholder="PASSWORD" aria-label="비밀번호"></div><button class="go" type="submit">LOGIN</button></div>
@@ -3759,7 +3759,7 @@ function home(){
   const hb=(key,i,t,badge)=>`<button class="ph-b${k===key?' on':''}" data-a="menu" data-k="${key}">${i}<span>${t}</span>${badge?`<em>${badge}</em>`:''}</button>`;
   const ttl=u.view?'교무행정팀 서비스':u.staff?'직원 서비스':u.role==='학장'?'학장 서비스':'교원 서비스';
   const pt=k==='rlv'?'재임용 대상자 조회':k==='home'?'교원 인사':k==='noti'?'알림':k==='settings'?'설정':k==='board'?'전체 현황':TITLE(k);
-  return `<div class="portal"><header class="ph"><button class="ph-logo" data-a="menu" data-k="home" aria-label="홈">${emb(40)}<b>00대</b></button>
+  return `<div class="portal"><header class="ph"><button class="ph-logo" data-a="menu" data-k="home" aria-label="홈">${emb(40)}<b>한국외대</b></button>
     <div class="ph-btns">${u.view?hb('settings',GEARI,'설정'):''}</div>
     <div class="ph-links"><div class="r1"><button class="bl${k==='noti'?' on':''}" data-a="menu" data-k="noti" aria-label="알림 ${n}건">알림${n?`<em>${n}</em>`:''}</button><i>|</i><button class="lo" data-a="out">로그아웃</button></div>${u.staff?'<div><button data-a="demoreset">데모 데이터 초기화</button></div>':''}</div></header>
   <div class="pb"><nav class="pn"><div class="pn-t">${ttl}</div>
